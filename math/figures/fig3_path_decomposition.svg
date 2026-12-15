@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Fig 3 - Path decomposition: intentional trend plus shake</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22303c"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="white"/>
+<text x="500.0" y="34.0" font-size="21" fill="#22303c" text-anchor="middle" font-weight="bold">Fig. 3 — One path, two frequencies:  drift + jitter</text>
+<text x="500.0" y="58.0" font-size="13.5" fill="#64748b" text-anchor="middle">Running example (1-D reduction):  C(i) = 6i + 8·sin(2πi/5),   i = 0…60</text>
+<rect x="95.0" y="95.0" width="800.0" height="330.0" rx="2" fill="white" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="95.0" y1="404.9" x2="895.0" y2="404.9" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="83.0" y="408.9" font-size="11" fill="#64748b" text-anchor="end">0</text>
+<line x1="95.0" y1="356.6" x2="895.0" y2="356.6" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="83.0" y="360.6" font-size="11" fill="#64748b" text-anchor="end">60</text>
+<line x1="95.0" y1="308.3" x2="895.0" y2="308.3" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="83.0" y="312.3" font-size="11" fill="#64748b" text-anchor="end">120</text>
+<line x1="95.0" y1="260.0" x2="895.0" y2="260.0" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="83.0" y="264.0" font-size="11" fill="#64748b" text-anchor="end">180</text>
+<line x1="95.0" y1="211.7" x2="895.0" y2="211.7" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="83.0" y="215.7" font-size="11" fill="#64748b" text-anchor="end">240</text>
+<line x1="95.0" y1="163.4" x2="895.0" y2="163.4" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="83.0" y="167.4" font-size="11" fill="#64748b" text-anchor="end">300</text>
+<line x1="95.0" y1="115.1" x2="895.0" y2="115.1" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="83.0" y="119.1" font-size="11" fill="#64748b" text-anchor="end">360</text>
+<line x1="95.0" y1="425.0" x2="95.0" y2="431.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="95.0" y="449.0" font-size="11" fill="#64748b" text-anchor="middle">0</text>
+<line x1="228.3" y1="425.0" x2="228.3" y2="431.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="228.3" y="449.0" font-size="11" fill="#64748b" text-anchor="middle">10</text>
+<line x1="361.7" y1="425.0" x2="361.7" y2="431.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="361.7" y="449.0" font-size="11" fill="#64748b" text-anchor="middle">20</text>
+<line x1="495.0" y1="425.0" x2="495.0" y2="431.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="495.0" y="449.0" font-size="11" fill="#64748b" text-anchor="middle">30</text>
+<line x1="628.3" y1="425.0" x2="628.3" y2="431.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="628.3" y="449.0" font-size="11" fill="#64748b" text-anchor="middle">40</text>
+<line x1="761.7" y1="425.0" x2="761.7" y2="431.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="761.7" y="449.0" font-size="11" fill="#64748b" text-anchor="middle">50</text>
+<line x1="895.0" y1="425.0" x2="895.0" y2="431.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="895.0" y="449.0" font-size="11" fill="#64748b" text-anchor="middle">60</text>
+<text x="495.0" y="473.0" font-size="13" fill="#64748b" text-anchor="middle">frame index i</text>
+<text x="38.0" y="260.0" font-size="13" fill="#64748b" text-anchor="middle">cumulative tₓ(i)  [px]</text>
+<polygon points="95.0,404.9 108.3,393.9 121.7,391.4 135.0,394.2 148.3,391.7 161.7,380.7 175.0,369.8 188.3,367.3 201.7,370.0 215.0,367.5 228.3,356.6 241.7,345.6 255.0,343.1 268.3,345.9 281.7,343.4 295.0,332.4 308.3,321.5 321.7,319.0 335.0,321.7 348.3,319.2 361.7,308.3 375.0,297.3 388.3,294.8 401.7,297.6 415.0,295.1 428.3,284.1 441.7,273.2 455.0,270.7 468.3,273.4 481.7,271.0 495.0,260.0 508.3,249.0 521.7,246.6 535.0,249.3 548.3,246.8 561.7,235.9 575.0,224.9 588.3,222.4 601.7,225.2 615.0,222.7 628.3,211.7 641.7,200.8 655.0,198.3 668.3,201.0 681.7,198.5 695.0,187.6 708.3,176.6 721.7,174.1 735.0,176.9 748.3,174.4 761.7,163.4 775.0,152.5 788.3,150.0 801.7,152.7 815.0,150.2 828.3,139.3 841.7,128.3 855.0,125.8 868.3,128.6 881.7,126.1 895.0,115.1 895.0,127.8 881.7,130.6 868.3,133.5 855.0,136.3 841.7,139.3 828.3,142.7 815.0,146.7 801.7,150.8 788.3,154.7 775.0,158.8 761.7,163.4 748.3,168.5 735.0,173.3 721.7,177.7 708.3,182.4 695.0,187.6 681.7,192.7 668.3,197.4 655.0,201.9 641.7,206.6 628.3,211.7 615.0,216.8 601.7,221.5 588.3,226.0 575.0,230.7 561.7,235.9 548.3,241.0 535.0,245.7 521.7,250.2 508.3,254.9 495.0,260.0 481.7,265.1 468.3,269.8 455.0,274.3 441.7,279.0 428.3,284.1 415.0,289.3 401.7,294.0 388.3,298.5 375.0,303.2 361.7,308.3 348.3,313.4 335.0,318.1 321.7,322.6 308.3,327.3 295.0,332.4 281.7,337.6 268.3,342.3 255.0,346.7 241.7,351.5 228.3,356.6 215.0,361.2 201.7,365.3 188.3,369.2 175.0,373.3 161.7,377.3 148.3,380.7 135.0,383.7 121.7,386.5 108.3,389.4 95.0,392.2" fill="#fee2e2" stroke="none" stroke-width="0" stroke-linejoin="round" fill-opacity="0.75"/>
+<polyline points="95.0,404.9 108.3,400.0 121.7,395.2 135.0,390.4 148.3,385.6 161.7,380.7 175.0,375.9 188.3,371.1 201.7,366.2 215.0,361.4 228.3,356.6 241.7,351.8 255.0,346.9 268.3,342.1 281.7,337.3 295.0,332.4 308.3,327.6 321.7,322.8 335.0,318.0 348.3,313.1 361.7,308.3 375.0,303.5 388.3,298.6 401.7,293.8 415.0,289.0 428.3,284.1 441.7,279.3 455.0,274.5 468.3,269.7 481.7,264.8 495.0,260.0 508.3,255.2 521.7,250.3 535.0,245.5 548.3,240.7 561.7,235.9 575.0,231.0 588.3,226.2 601.7,221.4 615.0,216.5 628.3,211.7 641.7,206.9 655.0,202.0 668.3,197.2 681.7,192.4 695.0,187.6 708.3,182.7 721.7,177.9 735.0,173.1 748.3,168.2 761.7,163.4 775.0,158.6 788.3,153.8 801.7,148.9 815.0,144.1 828.3,139.3 841.7,134.4 855.0,129.6 868.3,124.8 881.7,120.0 895.0,115.1" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="95.0,404.9 108.3,393.9 121.7,391.4 135.0,394.2 148.3,391.7 161.7,380.7 175.0,369.8 188.3,367.3 201.7,370.0 215.0,367.5 228.3,356.6 241.7,345.6 255.0,343.1 268.3,345.9 281.7,343.4 295.0,332.4 308.3,321.5 321.7,319.0 335.0,321.7 348.3,319.2 361.7,308.3 375.0,297.3 388.3,294.8 401.7,297.6 415.0,295.1 428.3,284.1 441.7,273.2 455.0,270.7 468.3,273.4 481.7,271.0 495.0,260.0 508.3,249.0 521.7,246.6 535.0,249.3 548.3,246.8 561.7,235.9 575.0,224.9 588.3,222.4 601.7,225.2 615.0,222.7 628.3,211.7 641.7,200.8 655.0,198.3 668.3,201.0 681.7,198.5 695.0,187.6 708.3,176.6 721.7,174.1 735.0,176.9 748.3,174.4 761.7,163.4 775.0,152.5 788.3,150.0 801.7,152.7 815.0,150.2 828.3,139.3 841.7,128.3 855.0,125.8 868.3,128.6 881.7,126.1 895.0,115.1" fill="none" stroke="#b91c1c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95.0,392.2 108.3,389.4 121.7,386.5 135.0,383.7 148.3,380.7 161.7,377.3 175.0,373.3 188.3,369.2 201.7,365.3 215.0,361.2 228.3,356.6 241.7,351.5 255.0,346.7 268.3,342.3 281.7,337.6 295.0,332.4 308.3,327.3 321.7,322.6 335.0,318.1 348.3,313.4 361.7,308.3 375.0,303.2 388.3,298.5 401.7,294.0 415.0,289.3 428.3,284.1 441.7,279.0 455.0,274.3 468.3,269.8 481.7,265.1 495.0,260.0 508.3,254.9 521.7,250.2 535.0,245.7 548.3,241.0 561.7,235.9 575.0,230.7 588.3,226.0 601.7,221.5 615.0,216.8 628.3,211.7 641.7,206.6 655.0,201.9 668.3,197.4 681.7,192.7 695.0,187.6 708.3,182.4 721.7,177.7 735.0,173.3 748.3,168.5 761.7,163.4 775.0,158.8 788.3,154.7 801.7,150.8 815.0,146.7 828.3,142.7 841.7,139.3 855.0,136.3 868.3,133.5 881.7,130.6 895.0,127.8" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="108.0" y="95.0" width="330.0" height="92.0" rx="6" fill="white" stroke="#cbd5e1" stroke-width="1.2"/>
+<polyline points="120.0,113.0 164.0,113.0" fill="none" stroke="#b91c1c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="174.0" y="117.0" font-size="12.5" fill="#22303c" text-anchor="start">C  observed cumulative path</text>
+<polyline points="120.0,139.0 164.0,139.0" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="174.0" y="143.0" font-size="12.5" fill="#22303c" text-anchor="start">S  smoothed virtual path (boxcar r=10)</text>
+<polyline points="120.0,165.0 164.0,165.0" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="174.0" y="169.0" font-size="12.5" fill="#22303c" text-anchor="start">pure intentional ramp  6i   (fixed point)</text>
+<text x="500.0" y="478.0" font-size="14" fill="#22303c" text-anchor="middle" font-weight="bold">shaded band = C − S :  exactly the unwanted part   ·   ramps pass through untouched (interior)</text>
+<text x="500.0" y="505.0" font-size="13.5" fill="#64748b" text-anchor="middle">Assumption A3 in one picture: slow = intended, fast = shake.  The path alone cannot prove this split.</text>
+<text x="500.0" y="535.0" font-size="13" fill="#b45309" text-anchor="middle" font-style="italic">Edges (first/last r frames) are flattened by edge padding — visible at both ends.</text>
+</svg>

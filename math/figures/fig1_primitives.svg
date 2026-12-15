@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Fig 1 - Primitives of an NGEK structure</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22303c"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="white"/>
+<text x="500.0" y="34.0" font-size="21" fill="#22303c" text-anchor="middle" font-weight="bold">Fig. 1 — Primitives: a frame strip, a time axis, a group</text>
+<text x="500.0" y="58.0" font-size="13.5" fill="#64748b" text-anchor="middle">Nothing else is assumed yet:  domain D,  times τᵢ,  group G acting on D</text>
+<text x="70.0" y="108.0" font-size="14" fill="#22303c" text-anchor="start" font-weight="bold">frames  Iᵢ : D → colour</text>
+<rect x="70.0" y="122.0" width="92.0" height="62.0" rx="4" fill="#e0f2fe" stroke="#22303c" stroke-width="1.6"/>
+<line x1="78.0" y1="172.0" x2="154.0" y2="134.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="78.0" y1="134.0" x2="154.0" y2="172.0" stroke="#64748b" stroke-width="1.0"/>
+<circle cx="102.2" cy="146.8" r="4" fill="#b45309" stroke="#22303c" stroke-width="1.2"/>
+<circle cx="129.8" cy="160.4" r="4" fill="#b91c1c" stroke="#22303c" stroke-width="1.2"/>
+<text x="116.0" y="204.0" font-size="13" fill="#64748b" text-anchor="middle">I0</text>
+<rect x="182.0" y="122.0" width="92.0" height="62.0" rx="4" fill="#e0f2fe" stroke="#22303c" stroke-width="1.6"/>
+<line x1="190.0" y1="172.0" x2="266.0" y2="134.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="190.0" y1="134.0" x2="266.0" y2="172.0" stroke="#64748b" stroke-width="1.0"/>
+<circle cx="214.2" cy="146.8" r="4" fill="#b45309" stroke="#22303c" stroke-width="1.2"/>
+<circle cx="241.8" cy="160.4" r="4" fill="#b91c1c" stroke="#22303c" stroke-width="1.2"/>
+<text x="228.0" y="204.0" font-size="13" fill="#64748b" text-anchor="middle">I1</text>
+<rect x="294.0" y="122.0" width="92.0" height="62.0" rx="4" fill="#e0f2fe" stroke="#22303c" stroke-width="1.6"/>
+<line x1="302.0" y1="172.0" x2="378.0" y2="134.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="302.0" y1="134.0" x2="378.0" y2="172.0" stroke="#64748b" stroke-width="1.0"/>
+<circle cx="326.2" cy="146.8" r="4" fill="#b45309" stroke="#22303c" stroke-width="1.2"/>
+<circle cx="353.8" cy="160.4" r="4" fill="#b91c1c" stroke="#22303c" stroke-width="1.2"/>
+<text x="340.0" y="204.0" font-size="13" fill="#64748b" text-anchor="middle">I2</text>
+<rect x="406.0" y="122.0" width="92.0" height="62.0" rx="4" fill="#e0f2fe" stroke="#22303c" stroke-width="1.6"/>
+<line x1="414.0" y1="172.0" x2="490.0" y2="134.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="414.0" y1="134.0" x2="490.0" y2="172.0" stroke="#64748b" stroke-width="1.0"/>
+<circle cx="438.2" cy="146.8" r="4" fill="#b45309" stroke="#22303c" stroke-width="1.2"/>
+<circle cx="465.8" cy="160.4" r="4" fill="#b91c1c" stroke="#22303c" stroke-width="1.2"/>
+<text x="452.0" y="204.0" font-size="13" fill="#64748b" text-anchor="middle">I3</text>
+<rect x="518.0" y="122.0" width="92.0" height="62.0" rx="4" fill="#e0f2fe" stroke="#22303c" stroke-width="1.6"/>
+<line x1="526.0" y1="172.0" x2="602.0" y2="134.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="526.0" y1="134.0" x2="602.0" y2="172.0" stroke="#64748b" stroke-width="1.0"/>
+<circle cx="550.2" cy="146.8" r="4" fill="#b45309" stroke="#22303c" stroke-width="1.2"/>
+<circle cx="577.8" cy="160.4" r="4" fill="#b91c1c" stroke="#22303c" stroke-width="1.2"/>
+<text x="564.0" y="204.0" font-size="13" fill="#64748b" text-anchor="middle">I₄</text>
+<text x="70.0" y="222.0" font-size="13.5" fill="#64748b" text-anchor="start">timestamps  τ₀ &lt; τ₁ &lt; … &lt; τ₄   (index i is not time)</text>
+<line x1="70.0" y1="238.0" x2="600.0" y2="238.0" stroke="#64748b" stroke-width="1.4"/>
+<line x1="116.0" y1="232.0" x2="116.0" y2="244.0" stroke="#64748b" stroke-width="1.4"/>
+<text x="116.0" y="262.0" font-size="12" fill="#64748b" text-anchor="middle">τ0</text>
+<line x1="228.0" y1="232.0" x2="228.0" y2="244.0" stroke="#64748b" stroke-width="1.4"/>
+<text x="228.0" y="262.0" font-size="12" fill="#64748b" text-anchor="middle">τ1</text>
+<line x1="340.0" y1="232.0" x2="340.0" y2="244.0" stroke="#64748b" stroke-width="1.4"/>
+<text x="340.0" y="262.0" font-size="12" fill="#64748b" text-anchor="middle">τ2</text>
+<line x1="452.0" y1="232.0" x2="452.0" y2="244.0" stroke="#64748b" stroke-width="1.4"/>
+<text x="452.0" y="262.0" font-size="12" fill="#64748b" text-anchor="middle">τ3</text>
+<line x1="564.0" y1="232.0" x2="564.0" y2="244.0" stroke="#64748b" stroke-width="1.4"/>
+<text x="564.0" y="262.0" font-size="12" fill="#64748b" text-anchor="middle">τ4</text>
+<text x="70.0" y="302.0" font-size="14" fill="#22303c" text-anchor="start" font-weight="bold">optional auxiliary path  ω(s) ∈ so(3)   (angular velocity)</text>
+<polyline points="70.0,330.0 80.0,322.7 90.0,317.5 100.0,316.0 110.0,318.7 120.0,324.7 130.0,332.2 140.0,339.1 150.0,343.3 160.0,343.6 170.0,339.9 180.0,333.2 190.0,325.6 200.0,319.3 210.0,316.2 220.0,317.1 230.0,321.8 240.0,329.0 250.0,336.4 260.0,342.0 270.0,344.0 280.0,341.9 290.0,336.3 300.0,328.8 310.0,321.7 320.0,317.0 330.0,316.2 340.0,319.4 350.0,325.8 360.0,333.4 370.0,340.0 380.0,343.6 390.0,343.3 400.0,339.0 410.0,332.1 420.0,324.5 430.0,318.6 440.0,316.0 450.0,317.6 460.0,322.8 470.0,330.1 480.0,337.4 490.0,342.5 500.0,343.9 510.0,341.2 520.0,335.2 530.0,327.7 540.0,320.8 550.0,316.6 560.0,316.4 570.0,320.2 580.0,326.9 590.0,334.5" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70.0" y="344.0" width="530.0" height="22.0" rx="3" fill="none" stroke="#cbd5e1" stroke-width="1.0"/>
+<text x="335.0" y="360.0" font-size="12" fill="#2563eb" text-anchor="middle">integrates to rotation increments — never to translation</text>
+<rect x="650.0" y="105.0" width="300.0" height="250.0" rx="10" fill="#f1f5f9" stroke="#22303c" stroke-width="1.6"/>
+<text x="800.0" y="132.0" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold">G  —  a Lie group of plane maps</text>
+<text x="800.0" y="158.0" font-size="14" fill="#0f766e" text-anchor="middle">default instance:  Sim(2)</text>
+<text x="800.0" y="182.0" font-size="14" fill="#22303c" text-anchor="middle">[tₓ, t_y, θ, ℓ]   ℓ = log scale</text>
+<rect x="700.0" y="205.0" width="200.0" height="105.0" rx="4" fill="white" stroke="#0f766e" stroke-width="2"/>
+<circle cx="760.0" cy="250.0" r="6" fill="#b45309" stroke="#22303c" stroke-width="1.2"/>
+<circle cx="845.0" cy="285.0" r="6" fill="#b91c1c" stroke="#22303c" stroke-width="1.2"/>
+<line x1="742.0" y1="295.0" x2="818.0" y2="232.0" stroke="#0f766e" stroke-width="2"/>
+<text x="800.0" y="342.0" font-size="12.5" fill="#64748b" text-anchor="middle">acts on points  p ↦ sR(θ)p + t</text>
+<text x="500.0" y="420.0" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold">The questions the framework will ask of these primitives:</text>
+<rect x="90.0" y="445.0" width="820.0" height="78.0" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="500.0" y="475.0" font-size="15" fill="#22303c" text-anchor="middle">Where did the camera go between frames?   (increments Tᵢ ∈ G)</text>
+<text x="500.0" y="500.0" font-size="15" fill="#22303c" text-anchor="middle">Which smooth virtual path should replace the observed one?   (S vs C)</text>
+<text x="500.0" y="537.0" font-size="13" fill="#b45309" text-anchor="middle" font-style="italic">frame strip · time axis · group   →   paths in G</text>
+</svg>

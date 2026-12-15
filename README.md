@@ -53,9 +53,9 @@ Config keys (`configs/offline_stabilizer.json`): `smoothing_radius`
   `cv2.estimateAffinePartial2D(prev, curr)`) maps a static point's
   previous-frame pixels to its current-frame pixels — content motion,
   the inverse of physical camera motion.
-- Cumulative trajectory `C[i] = T[i] @ C[i-1]`, `C[0] = I`.
-  Smoothing happens in `[tx, ty, theta, log_scale]` space with
-  theta unwrapped. Compensation warp `W[i] = S[i] @ inv(C[i])`
+- Cumulative trajectory $C[i] = T[i] \cdot C[i-1]$, $C[0] = I$.
+  Smoothing happens in $[t_x, t_y, \theta, log_{scale}]$ space with
+  theta unwrapped. Compensation warp $W[i] = S[i] \cdot inv(C[i])$
   (smoothed @ inverse-original) is applied with `cv2.warpAffine`.
   See `stabilization/trajectory.py`.
 - Timestamps: frame timestamps are read with `CAP_PROP_POS_MSEC`

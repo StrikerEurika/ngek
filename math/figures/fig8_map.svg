@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Fig 8 - Map of the full NGEK structure</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22303c"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="white"/>
+<text x="500.0" y="34.0" font-size="21" fill="#22303c" text-anchor="middle" font-weight="bold">Fig. 8 — Map:  the whole NGEK structure at once</text>
+<text x="500.0" y="58.0" font-size="13.5" fill="#64748b" text-anchor="middle">Observe  →  accumulate  →  choose virtual path  →  render  →  crop</text>
+<rect x="40.0" y="110.0" width="190.0" height="130.0" rx="10" fill="#f1f5f9" stroke="#2563eb" stroke-width="1.8"/>
+<text x="135.0" y="136.0" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">OBSERVE</text>
+<text x="135.0" y="162.0" font-size="12.5" fill="#22303c" text-anchor="middle">frames Iᵢ, times τᵢ</text>
+<text x="135.0" y="182.0" font-size="12.5" fill="#22303c" text-anchor="middle">optional ω(s) ∈ so(3)</text>
+<rect x="275.0" y="110.0" width="190.0" height="130.0" rx="10" fill="white" stroke="#2563eb" stroke-width="1.8"/>
+<text x="370.0" y="136.0" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">ESTIMATE  ℰ</text>
+<text x="370.0" y="162.0" font-size="12.5" fill="#22303c" text-anchor="middle">(Tᵢ , cᵢ) per pair</text>
+<text x="370.0" y="182.0" font-size="12.5" fill="#22303c" text-anchor="middle">Tᵢ ∈ G,  cᵢ ∈ [0,1]</text>
+<text x="370.0" y="202.0" font-size="12.5" fill="#22303c" text-anchor="middle">low cᵢ ⇒ Tᵢ = e, flagged</text>
+<rect x="510.0" y="110.0" width="190.0" height="130.0" rx="10" fill="white" stroke="#0f766e" stroke-width="1.8"/>
+<text x="605.0" y="136.0" font-size="14.5" fill="#0f766e" text-anchor="middle" font-weight="bold">ACCUMULATE</text>
+<text x="605.0" y="162.0" font-size="12.5" fill="#22303c" text-anchor="middle">C₀ = e</text>
+<text x="605.0" y="182.0" font-size="12.5" fill="#22303c" text-anchor="middle">Cᵢ = Tᵢ·Cᵢ₋₁</text>
+<text x="605.0" y="202.0" font-size="12.5" fill="#22303c" text-anchor="middle">observed path C ∈ Gᴺ</text>
+<rect x="745.0" y="110.0" width="215.0" height="130.0" rx="10" fill="#f1f5f9" stroke="#0f766e" stroke-width="1.8"/>
+<text x="852.5" y="136.0" font-size="14.5" fill="#0f766e" text-anchor="middle" font-weight="bold">CHOOSE  𝒫_Λ</text>
+<text x="852.5" y="162.0" font-size="12.5" fill="#22303c" text-anchor="middle">virtual path S ∈ Gᴺ</text>
+<text x="852.5" y="182.0" font-size="12.5" fill="#22303c" text-anchor="middle">energy E_Λ(C, S)</text>
+<text x="852.5" y="202.0" font-size="12.5" fill="#22303c" text-anchor="middle">lookahead L (Fig. 6)</text>
+<rect x="745.0" y="300.0" width="215.0" height="120.0" rx="10" fill="white" stroke="#b45309" stroke-width="1.8"/>
+<text x="852.5" y="326.0" font-size="14.5" fill="#b45309" text-anchor="middle" font-weight="bold">RENDER</text>
+<text x="852.5" y="352.0" font-size="12.5" fill="#22303c" text-anchor="middle">Wᵢ = SᵢCᵢ⁻¹</text>
+<text x="852.5" y="372.0" font-size="12.5" fill="#22303c" text-anchor="middle">Ĩᵢ = Iᵢ ∘ Wᵢ⁻¹</text>
+<rect x="510.0" y="300.0" width="190.0" height="120.0" rx="10" fill="#f1f5f9" stroke="#b45309" stroke-width="1.8"/>
+<text x="605.0" y="326.0" font-size="14.5" fill="#b45309" text-anchor="middle" font-weight="bold">CROP  κ_f</text>
+<text x="605.0" y="352.0" font-size="12.5" fill="#22303c" text-anchor="middle">D′ ⊆ ⋂ᵢ Wᵢ(D)</text>
+<text x="605.0" y="372.0" font-size="12.5" fill="#22303c" text-anchor="middle">retained area ↓ as</text>
+<text x="605.0" y="392.0" font-size="12.5" fill="#22303c" text-anchor="middle">excursion ↑</text>
+<rect x="275.0" y="300.0" width="190.0" height="120.0" rx="10" fill="white" stroke="#22303c" stroke-width="1.8"/>
+<text x="370.0" y="326.0" font-size="14.5" fill="#22303c" text-anchor="middle" font-weight="bold">OUTPUT</text>
+<text x="370.0" y="352.0" font-size="12.5" fill="#22303c" text-anchor="middle">stabilized frames Ĩᵢ</text>
+<text x="370.0" y="372.0" font-size="12.5" fill="#22303c" text-anchor="middle">on domain D′</text>
+<line x1="230.0" y1="175.0" x2="270.0" y2="175.0" stroke="#22303c" stroke-width="2.0" marker-end="url(#arr)"/>
+<line x1="465.0" y1="175.0" x2="505.0" y2="175.0" stroke="#22303c" stroke-width="2.0" marker-end="url(#arr)"/>
+<line x1="700.0" y1="175.0" x2="740.0" y2="175.0" stroke="#22303c" stroke-width="2.0" marker-end="url(#arr)"/>
+<line x1="852.0" y1="240.0" x2="852.0" y2="295.0" stroke="#22303c" stroke-width="2.0" marker-end="url(#arr)"/>
+<line x1="745.0" y1="360.0" x2="705.0" y2="360.0" stroke="#22303c" stroke-width="2.0" marker-end="url(#arr)"/>
+<line x1="510.0" y1="360.0" x2="470.0" y2="360.0" stroke="#22303c" stroke-width="2.0" marker-end="url(#arr)"/>
+<rect x="40.0" y="300.0" width="190.0" height="120.0" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="135.0" y="326.0" font-size="14.5" fill="#b45309" text-anchor="middle" font-weight="bold">GYRO PATH</text>
+<text x="135.0" y="352.0" font-size="12.5" fill="#22303c" text-anchor="middle">ΔR = exp ∫(ω − b) ds</text>
+<text x="135.0" y="374.0" font-size="12.5" fill="#22303c" text-anchor="middle">calibration (R, δ, b)</text>
+<text x="135.0" y="396.0" font-size="12.5" fill="#b91c1c" text-anchor="middle">rotation only</text>
+<line x1="135.0" y1="240.0" x2="135.0" y2="295.0" stroke="#b45309" stroke-width="2.0" marker-end="url(#arr)"/>
+<line x1="230.0" y1="360.0" x2="270.0" y2="360.0" stroke="#b45309" stroke-width="2"/>
+<line x1="230.0" y1="360.0" x2="273.0" y2="300.0" stroke="#b45309" stroke-width="2.0" marker-end="url(#arr)"/>
+<text x="250.0" y="335.0" font-size="12" fill="#b45309" text-anchor="start">fuse</text>
+<line x1="852.0" y1="240.0" x2="852.0" y2="262.0" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="500.0" y="478.0" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold">Free choices (the tuple 𝔑):     G   ·   ℰ   ·   Λ (kernel / energy weights)   ·   L (lookahead)   ·   f (crop cap)</text>
+<text x="500.0" y="508.0" font-size="13.5" fill="#0f766e" text-anchor="middle">Conserved: slow/intentional component · group validity · time order · valid interior D′</text>
+<text x="500.0" y="535.0" font-size="13" fill="#64748b" text-anchor="middle" font-style="italic">Any instance = one point in this diagram.  Swapping ℰ never rewrites 𝒫 or ℛ — that is the modularity claim (C1).</text>
+</svg>

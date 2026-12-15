@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Fig 5 - Compensation warp and the valid crop domain</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22303c"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="white"/>
+<text x="500.0" y="34.0" font-size="21" fill="#22303c" text-anchor="middle" font-weight="bold">Fig. 5 — Zoom:  warp Wᵢ = SᵢCᵢ⁻¹  and the price in field of view</text>
+<text x="500.0" y="58.0" font-size="13.5" fill="#64748b" text-anchor="middle">Shading = pixels valid for every frame at once   ·   D′ ⊆ ⋂ᵢ Wᵢ(D)</text>
+<polygon points="261.3,111.2 819.9,72.2 842.3,391.4 283.6,430.4" fill="#fef3c7" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 5" fill-opacity="0.55"/>
+<rect x="220.0" y="125.0" width="560.0" height="320.0" rx="2" fill="white" stroke="#22303c" stroke-width="2"/>
+<rect x="272.0" y="163.0" width="456.0" height="244.0" rx="2" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" fill-opacity="0.6"/>
+<text x="500.0" y="145.0" font-size="13" fill="#64748b" text-anchor="middle">source frame D</text>
+<text x="500.0" y="183.0" font-size="13.5" fill="#0f766e" text-anchor="middle" font-weight="bold">D′  valid output (every Wᵢ(D) covers it)</text>
+<line x1="226.0" y1="131.0" x2="257.3" y2="113.2" stroke="#b91c1c" stroke-width="2.0" marker-end="url(#arr)"/>
+<text x="212.0" y="113.0" font-size="12.5" fill="#b91c1c" text-anchor="end">corner excursion d = maxᵢ,ₖ |(Wᵢk) − k|</text>
+<line x1="272.0" y1="137.0" x2="272.0" y2="155.0" stroke="#0f766e" stroke-width="2.0" marker-end="url(#arrT)"/>
+<text x="282.0" y="149.0" font-size="12.5" fill="#0f766e" text-anchor="start">margin m = ⌈d⌉</text>
+<text x="786.0" y="111.0" font-size="12.5" fill="#b45309" text-anchor="start">warped outline (one i)</text>
+<rect x="90.0" y="462.0" width="820.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#22303c" stroke-width="1.3"/>
+<text x="500.0" y="487.0" font-size="14" fill="#22303c" text-anchor="middle">retained area  =  (W−2mₓ)(H−2m_y) / WH        uncapped: border-free guarantee</text>
+<text x="500.0" y="510.0" font-size="13" fill="#b91c1c" text-anchor="middle">capped at f·W, f·H (instance f = 0.2):  if the clamp binds, invalid border may remain — guarantee lost</text>
+</svg>

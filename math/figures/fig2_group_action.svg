@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Fig 2 - The similarity group Sim(2) acting on the plane</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22303c"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="white"/>
+<text x="500.0" y="34.0" font-size="21" fill="#22303c" text-anchor="middle" font-weight="bold">Fig. 2 — The group G = Sim(2):  move, turn, zoom — uniformly</text>
+<text x="500.0" y="58.0" font-size="13.5" fill="#64748b" text-anchor="middle">One matrix  T = [ sR(θ)  t ; 0  1 ]  ·  orientation preserved (det = s² &gt; 0)</text>
+<rect x="35.0" y="100.0" width="210.0" height="250.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<polygon points="85.0,187.0 195.0,187.0 195.0,263.0 85.0,263.0" fill="white" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="132.0,263.0 148.0,263.0 148.0,211.0 132.0,211.0" fill="#64748b" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="120.0,211.0 160.0,211.0 140.0,187.0" fill="#64748b" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="140.0" cy="187.0" r="3.5" fill="#22303c" stroke="#22303c" stroke-width="1.2"/>
+<text x="140.0" y="378.0" font-size="15" fill="#64748b" text-anchor="middle" font-weight="bold">identity</text>
+<rect x="285.0" y="100.0" width="210.0" height="250.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<polygon points="357.0,187.0 467.0,187.0 467.0,263.0 357.0,263.0" fill="white" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="404.0,263.0 420.0,263.0 420.0,211.0 404.0,211.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="392.0,211.0 432.0,211.0 412.0,187.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="412.0" cy="187.0" r="3.5" fill="#22303c" stroke="#22303c" stroke-width="1.2"/>
+<text x="390.0" y="378.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">translation</text>
+<rect x="535.0" y="100.0" width="210.0" height="250.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<polygon points="601.6,150.8 723.0,215.3 678.4,299.2 557.0,234.7" fill="white" stroke="#0f766e" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="608.9,262.2 626.5,271.6 657.0,214.2 639.4,204.9" fill="#0f766e" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="626.1,197.8 670.3,221.3 662.3,183.1" fill="#0f766e" stroke="#0f766e" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="662.3" cy="183.1" r="3.5" fill="#22303c" stroke="#22303c" stroke-width="1.2"/>
+<text x="640.0" y="378.0" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="bold">rotation + scale</text>
+<rect x="785.0" y="100.0" width="210.0" height="250.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<polygon points="873.6,132.8 995.0,197.3 950.4,281.2 829.0,216.7" fill="white" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="880.9,244.2 898.5,253.6 929.0,196.2 911.4,186.9" fill="#b45309" stroke="#b45309" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="898.1,179.8 942.3,203.3 934.3,165.1" fill="#b45309" stroke="#b45309" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="934.3" cy="165.1" r="3.5" fill="#22303c" stroke="#22303c" stroke-width="1.2"/>
+<text x="890.0" y="378.0" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">composition  B∘A</text>
+<text x="500.0" y="405.0" font-size="14" fill="#22303c" text-anchor="middle">A = translate,   B = rotate+scale:   B∘A ≠ A∘B  —  order is physics, not bookkeeping</text>
+<rect x="90.0" y="425.0" width="820.0" height="92.0" rx="10" fill="white" stroke="#22303c" stroke-width="1.4"/>
+<circle cx="125.0" cy="447.0" r="5" fill="#0f766e" stroke="#22303c" stroke-width="1.2"/>
+<text x="145.0" y="452.0" font-size="13.5" fill="#22303c" text-anchor="start">t = (tₓ, t_y) ∈ R²</text>
+<text x="880.0" y="452.0" font-size="13" fill="#64748b" text-anchor="end" font-style="italic">where the motif went</text>
+<circle cx="125.0" cy="471.0" r="5" fill="#b45309" stroke="#22303c" stroke-width="1.2"/>
+<text x="145.0" y="476.0" font-size="13.5" fill="#22303c" text-anchor="start">θ ∈ (−π, π]   (screen: y-down ⇒ +θ looks clockwise)</text>
+<text x="880.0" y="476.0" font-size="13" fill="#64748b" text-anchor="end" font-style="italic">how it turned</text>
+<circle cx="125.0" cy="495.0" r="5" fill="#2563eb" stroke="#22303c" stroke-width="1.2"/>
+<text x="145.0" y="500.0" font-size="13.5" fill="#22303c" text-anchor="start">ℓ = log s ∈ R</text>
+<text x="880.0" y="500.0" font-size="13" fill="#64748b" text-anchor="end" font-style="italic">how much it zoomed (multiplicative)</text>
+</svg>

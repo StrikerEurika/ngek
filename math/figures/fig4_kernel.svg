@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Fig 4 - Kernels: centred versus causal smoothing</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22303c"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="white"/>
+<text x="500.0" y="34.0" font-size="21" fill="#22303c" text-anchor="middle" font-weight="bold">Fig. 4 — The selector 𝒫:  centred (offline) vs causal (streaming)</text>
+<text x="500.0" y="58.0" font-size="13.5" fill="#64748b" text-anchor="middle">Same weights, different information:  where the window sits decides what Sᵢ may know</text>
+<rect x="60.0" y="105.0" width="420.0" height="250.0" rx="10" fill="#f1f5f9" stroke="#22303c" stroke-width="1.4"/>
+<text x="270.0" y="132.0" font-size="14.5" fill="#0f766e" text-anchor="middle" font-weight="bold">centred window  (offline, lookahead r)</text>
+<rect x="106.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="126.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">-3</text>
+<rect x="154.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="174.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">-2</text>
+<rect x="202.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="222.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">-1</text>
+<rect x="250.0" y="210.0" width="40.0" height="90.0" rx="3" fill="#0f766e" stroke="#0f766e" stroke-width="1.6"/>
+<text x="270.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">0</text>
+<rect x="298.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="318.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">+1</text>
+<rect x="346.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="366.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">+2</text>
+<rect x="394.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="414.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">+3</text>
+<line x1="270.0" y1="205.0" x2="270.0" y2="300.0" stroke="#b91c1c" stroke-width="2"/>
+<text x="270.0" y="192.0" font-size="14" fill="#b91c1c" text-anchor="middle">i</text>
+<text x="270.0" y="340.0" font-size="12.5" fill="#64748b" text-anchor="middle">uses past and future  ·  zero phase lag on a ramp</text>
+<rect x="520.0" y="105.0" width="420.0" height="250.0" rx="10" fill="#f1f5f9" stroke="#22303c" stroke-width="1.4"/>
+<text x="730.0" y="132.0" font-size="14.5" fill="#b45309" text-anchor="middle" font-weight="bold">causal window  (streaming, lookahead 0)</text>
+<rect x="830.0" y="210.0" width="40.0" height="90.0" rx="3" fill="#b45309" stroke="#b45309" stroke-width="1.6"/>
+<text x="850.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">0</text>
+<rect x="782.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="802.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">−1</text>
+<rect x="734.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="754.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">−2</text>
+<rect x="686.0" y="210.0" width="40.0" height="90.0" rx="3" fill="white" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="706.0" y="320.0" font-size="12" fill="#22303c" text-anchor="middle">−3</text>
+<line x1="850.0" y1="205.0" x2="850.0" y2="300.0" stroke="#b91c1c" stroke-width="2"/>
+<text x="850.0" y="192.0" font-size="14" fill="#b91c1c" text-anchor="middle">i</text>
+<polygon points="610.0,300.0 610.0,262.0 706.0,262.0 706.0,300.0" fill="none" stroke="#b45309" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<text x="658.0" y="252.0" font-size="12" fill="#b45309" text-anchor="middle">lookahead buffer</text>
+<text x="730.0" y="340.0" font-size="12.5" fill="#64748b" text-anchor="middle">uses past only  ·  lags a ramp by r/2 frames</text>
+<text x="500.0" y="392.0" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold">Consequence on an intentional ramp  φ(i) = a·i :</text>
+<line x1="140.0" y1="500.0" x2="860.0" y2="500.0" stroke="#64748b" stroke-width="1.2"/>
+<line x1="140.0" y1="500.0" x2="140.0" y2="415.0" stroke="#64748b" stroke-width="1.2"/>
+<polyline points="140.0,495.0 860.0,425.0" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="140.0,495.0 860.0,425.0" fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="140.0,500.0 860.0,442.0" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="700.0" y1="448.0" x2="700.0" y2="462.0" stroke="#b45309" stroke-width="2.0" marker-end="url(#arr)"/>
+<text x="716.0" y="460.0" font-size="13" fill="#b45309" text-anchor="start" font-weight="bold">lag = a·r/2</text>
+<text x="300.0" y="440.0" font-size="13" fill="#0f766e" text-anchor="middle">centred: unchanged</text>
+<text x="300.0" y="472.0" font-size="13" fill="#b45309" text-anchor="middle">causal: shifted right</text>
+<text x="500.0" y="535.0" font-size="13.5" fill="#64748b" text-anchor="middle" font-style="italic">A buffer of L frames buys back the centred window at latency L/fps — foresight is paid for in time.</text>
+</svg>
