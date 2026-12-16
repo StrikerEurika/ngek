@@ -55,4 +55,5 @@ outputs/
 Thumbs.db
 
 
-docs/
+# Word lock/originals in docs (the .md specs in docs/ are tracked)
+docs/*.docx

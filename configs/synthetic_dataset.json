@@ -1,0 +1,36 @@
+{
+    "seed": 0,
+    "frame_width": 320,
+    "frame_height": 240,
+    "canvas_width": 1280,
+    "canvas_height": 720,
+    "n_frames": 60,
+    "fps": 30,
+    "fps_choices": [24, 30, 60],
+    "fov_deg": 60,
+    "rolling_shutter_band_rows": 8,
+    "blur_max_kernel": 15,
+    "n_sources": 10,
+    "scenarios_per_source": 2,
+    "scenarios": ["pan_shake", "rotation_shake", "zoom_pan", "pan", "rotation", "walking", "running", "combined"],
+    "low_texture_source_fraction": 0.1,
+    "degradation_probs": {
+        "motion_blur": 0.3,
+        "low_light": 0.3,
+        "rolling_shutter": 0.3
+    },
+    "gyro": {
+        "enabled": true,
+        "rate_hz": 200,
+        "bias_std_rad_s": 0.01,
+        "noise_std_rad_s": 0.005,
+        "time_offset_std_sec": 0.005,
+        "drop_rate": 0.02,
+        "burst_drop_prob": 0.3,
+        "burst_drop_max_sec": 0.15
+    },
+    "split": {
+        "seed": 123,
+        "ratios": [0.7, 0.15, 0.15]
+    }
+}

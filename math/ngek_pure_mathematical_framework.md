@@ -128,7 +128,7 @@ by freezing coordinates of $\mathfrak N$ (§5).
 Each claim is tagged with its boundary. Proof sketches use only A1–A8 and
 elementary algebra; the running example is checked in Fig. 3.
 
-**C1 — Factorization and modularity.** [Claim] The output depends on
+**C1: Factorization and modularity.** [Claim] The output depends on
 $\mathcal E$ *only through* $C=\Pi((T_i))$; $\mathcal P_\Lambda$ and rendering
 see nothing else. Hence estimators are interchangeable without touching
 selection or rendering, and estimator quality is measurable on $C$ alone.
@@ -137,7 +137,7 @@ component shared by $C$ and $S$ cancels in $S_iC_i^{-1}$. ∎
 *Boundary:* “only through $C$” also means estimator errors enter $C$
 unfiltered (C7).
 
-**C2 — Closure in the chart, failure under matrix averaging.** [Claim]
+**C2: Closure in the chart, failure under matrix averaging.** [Claim]
 For $G=\mathrm{Sim}(2)$ the parametrization $(t_x,t_y,\theta,\ell)$ gives a
 bijection $\mathbb R^2\times\mathbb R\times\mathbb R\to$ universal cover,
 $\widetilde{\mathrm{Sim}(2)}\to\mathrm{Sim}(2)$; averaging in the chart
@@ -147,7 +147,7 @@ rotations is shrunk/sheared, not a rotation). *Sketch:* $s=\sqrt{A_{11}^2+A_{21}
 $\theta=\mathrm{atan2}(A_{21},A_{11})$ is exact on similarities; $R(\theta)$
 is $2\pi$-periodic so the lift is harmless. ∎
 
-**C3 — Fixed points: constants and ramps.** [Claim] Any symmetric centred
+**C3: Fixed points: constants and ramps.** [Claim] Any symmetric centred
 kernel fixes constants and linear ramps in the interior
 ($\sum_{k=-r}^{r}k=0$ ⇒ $\widetilde\varphi_i=\varphi_i$ for $\varphi_i=ai+b$),
 and has DC gain $H(0)=1$. A causal kernel fixes constants but shifts ramps
@@ -157,14 +157,14 @@ $r$ frames), and a fast *intentional* snap is smoothed away too — the prior,
 not a theorem, decides what is “intended”. This is the framework’s central
 non-identifiability: $C$ alone cannot split slow/fast along any other axis.
 
-**C4 — Frequency contraction.** [Claim] The centred boxcar of radius $r$
+**C4: Frequency contraction.** [Claim] The centred boxcar of radius $r$
 has response $H(\omega)=\sin((2r+1)\omega/2)/\bigl((2r+1)\sin(\omega/2)\bigr)$,
 $|H|\le1$, decaying into the stop-band with sidelobes (a crude low-pass).
 *Sketch:* geometric series. The running example’s period-5 oscillation at
 $r=10$ is attenuated by $|H(2\pi/5)|\approx0.048$ — computed in Fig. 3’s
 setting, consistent with the repository test suite’s shake-reduction check.
 
-**C5 — Crop is intersection, and the cap breaks the guarantee.** [Claim]
+**C5: Crop is intersection, and the cap breaks the guarantee.** [Claim]
 $D_{\mathrm{valid}}=\bigcap_iW_i(D)$ is the largest border-free domain;
 a centred rectangle $D'$ inside it is sufficient, with margins
 $m_x=\min(\lceil d_x\rceil,\lfloor Wf\rfloor)$ from the maximal corner
@@ -174,7 +174,7 @@ inside $D$. *Boundary:* symmetric max-excursion margins over-crop the
 opposite side; if $d_x>Wf$ the clamp binds and border may remain. Exact
 $\kappa$ vs capped $\kappa_f$ are different instances (A6).
 
-**C6 — Correspondence geometry of estimator instances.** [Claim] Any
+**C6: Correspondence geometry of estimator instances.** [Claim] Any
 least-squares similarity fit to correspondences $(p_j,q_j)$ is closed-form:
 $\theta^*=\mathrm{atan2}(C_2,C_1)$, $s^*=\sqrt{C_1^2+C_2^2}/S_{pp}$,
 $t^*=\bar q-s^*R(\theta^*)\bar p$ (centroids eliminate $t$). Two pairs
@@ -184,7 +184,7 @@ $1-(1-w^m)^k$ under independence. *Boundary:* thresholds and the inlier
 ratio $c=\hat w$ are instance choices; $\hat w$ is a weight, not a
 calibrated probability (A7).
 
-**C7 — Error compounding and exactness classes.** [Claim] If
+**C7: Error compounding and exactness classes.** [Claim] If
 $\hat T_i=T_iE_i$, then $\hat C_N=\hat T_N\cdots\hat T_1$ compounds all
 $E_i$ (conjugated by later factors): drift grows with $N$ absent correction.
 A single global $G$ is *exact* only on its exactness class — $\mathrm{Sim}(2)$:
@@ -196,7 +196,7 @@ not noise. Auxiliary $\omega$ integrates to rotation increments and gives
 extra assumptions. A $0.01$ rad/s gyro bias left uncorrected is
 $\approx0.57^\circ$/s of phantom rotation — bias is a first-class unknown.
 
-**C8 — Information monotonicity and latency price.** [Claim] For nested
+**C8: Information monotonicity and latency price.** [Claim] For nested
 information patterns ($L_1\le L_2$ ⇒ $\mathcal F^{+L_1}\subseteq\mathcal F^{+L_2}$)
 and a variational selector, feasible sets nest, so optimal values satisfy
 $\mathcal E^*_\infty\le\mathcal E^*_L\le\mathcal E^*_0$. A buffered centred

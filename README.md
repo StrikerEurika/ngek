@@ -5,7 +5,10 @@ See `docs/ai_camera_stabilization_research_brief_v1.md` for the full
 spec and `docs/ai_camera_stabilization_plan_and_tasks_v1.md` for the
 tracked plan. **Status: Milestone 1 (conventional OpenCV offline
 stabilizer, Baseline B1) complete and verified on synthetic clips.
-No learned model has been trained yet.**
+Phase 2 (dataset survey + synthetic data pipeline v2 with gyro,
+degradations, and by-source splits) complete 2026-12-16, except
+real-dataset licensing confirmation (still open). No learned model
+has been trained yet.**
 
 ## Setup
 
@@ -96,18 +99,51 @@ estimator, so treat reductions as relative, not ground truth):
 | zoom_pan | 250x196 | 64% | -57% | -44% | -94% | -74% | mean tx/ty keep sign/magnitude (pan+zoom preserved) |
 | low_texture | 320x240 | 100% | 0% | 0% | 0% | 0% | **known failure**: 59/59 inter-frame estimates low-confidence, identity fallback, no crash |
 
+## Synthetic dataset v2 (Phase 2)
+
+Dataset survey (DeepStab, NUS, GoPro-Gyro, GoPro-IMU: download
+links verified live 2026-12-16, no license statement found on any
+landing page — licensing confirmation still open) and the full
+sample-schema/split specification: `docs/dataset_survey.md`.
+
+```bash
+uv run python scripts/generate_synthetic_dataset.py \
+    --config configs/synthetic_dataset.json \
+    --output-dir outputs/synthetic_v2
+# -> <split>/<clip_id>.npz (frames (T,3,H,W), gyro (N,4) [t,gx,gy,gz],
+#    motion_gt (T,4) content-motion GT, confidence, valid_mask,
+#    timestamps, intrinsics K) + .mp4/.poses.csv/.gyro.csv sidecars,
+#    manifest.jsonl, dataset.json
+```
+
+Scenarios: legacy `pan_shake/rotation_shake/zoom_pan/low_texture`
+(bit-identical to v1; the v1 script is now a thin CLI over
+`synthetic.generator`) plus `pan`, `rotation`, `walking`,
+`running`, `combined`. Per-clip degradations: directional motion
+blur, low-light noise, rolling-shutter-like readout. Gyro is a
+synthetic equivalent-rotation stream with bias/noise/clock-offset/
+drops (see `synthetic/gyro.py` — not a calibrated real IMU).
+Splits are by source canvas (70/15/15 target over sources), never
+by frame. Default seed-0 run: 20 clips / 10 sources (12 train /
+4 val / 4 test clips), all samples pass `validate_sample`.
+
 ## Tests
 
 ```bash
-uv run pytest        # 20 tests: transforms, trajectory math, stabilizer integration
+uv run pytest        # 40 tests: transforms, trajectory, stabilizer, synthetic v2
 uv run ruff check .  # lint
 ```
 
 Coverage: transform composition/inversion/similarity round-trips,
 trajectory accumulation, smoothing (shake reduction with pan
 preservation, angle unwrap across +/-pi), crop-margin computation,
-and end-to-end stabilization of a synthetic shaky clip plus a blank
-(failure) clip that must not crash. Last run: 20 passed.
+end-to-end stabilization of a synthetic shaky clip plus a blank
+(failure) clip that must not crash — and Phase 2: GT sign
+conventions vs poses, schema validation + npz round-trip, gyro
+integration/bias/drops, by-source split disjointness/determinism,
+legacy-scenario bit-identity (row-0 pose values), degradations,
+variable fps/intrinsics, and a tiny end-to-end dataset build.
+Last run: 40 passed.
 
 ## Limitations and known failures
 
@@ -134,19 +170,31 @@ and end-to-end stabilization of a synthetic shaky clip plus a blank
   `smoothing_radius` frames.
 - Output codec is `mp4v` via OpenCV `VideoWriter`; exotic input
   codecs that OpenCV cannot decode will raise `cannot open video`.
+- **Synthetic v2 is flat:** a 2-D canvas has no parallax/depth, so a
+  single global similarity is exact and models trained on it may
+  not transfer to real scenes; the gyro is an equivalent-rotation
+  model of window motion, not a calibrated IMU; rolling shutter is
+  an 8-row-band approximation and blur a straight-line kernel.
+  Real-dataset licensing is unconfirmed (see dataset survey), so
+  no real footage is bundled yet.
 
 ## Layout
 
 ```
-configs/               experiment config (offline_stabilizer.json)
+configs/               experiment configs (offline_stabilizer.json,
+                       synthetic_dataset.json)
 motion/transforms.py   homogeneous/similarity transform utilities
+synthetic/             Phase-2 pipeline: schema.py, gyro.py,
+                       degradations.py, splits.py, generator.py,
+                       dataset.py
 stabilization/
   trajectory.py        accumulation, smoothing, compensation, crop
   offline.py           B1 stabilizer (ORB + RANSAC, 2-pass streaming)
 scripts/               stabilize_video.py, generate_test_clips.py,
+                       generate_synthetic_dataset.py,
                        evaluate_stabilization.py
-tests/                 transform/trajectory/stabilizer tests
-docs/                  research brief + plan/tasks
+tests/                 transform/trajectory/stabilizer/synthetic tests
+docs/                  research brief + plan/tasks + dataset survey
 outputs/, data/        generated artifacts (git-ignored)
 ```
 

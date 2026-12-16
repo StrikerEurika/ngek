@@ -1,10 +1,10 @@
 {
-  "smoothing_radius": 15,
-  "max_features": 2000,
-  "max_matches": 500,
-  "min_matches": 12,
-  "min_inliers": 8,
-  "min_inlier_ratio": 0.3,
-  "max_crop_fraction": 0.2,
-  "border_mode": "replicate"
+    "smoothing_radius": 15,
+    "max_features": 2000,
+    "max_matches": 500,
+    "min_matches": 12,
+    "min_inliers": 8,
+    "min_inlier_ratio": 0.3,
+    "max_crop_fraction": 0.2,
+    "border_mode": "replicate"
 }
